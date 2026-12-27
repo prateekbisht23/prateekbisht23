@@ -18,6 +18,7 @@ The day job ships on Bitbucket, out of frame. What's here is what I build on my 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [claude-code-microVM](https://github.com/prateekbisht23/claude-code-microVM) | Every chat gets its own Claude Code agent in a KVM microVM that boots in ~0.3 s. State lives on per-chat S3 volumes, so idle VMs die without losing work. | Bun · TypeScript · KVM · EC2 · S3 |
+| [Headroom](https://github.com/prateekbisht23/headroom) | An auto-DJ that tries out each mix as real audio before you hear it, with an illustrated crowd that reacts to the music. One HTML file. [headroom.bishh.dev](https://headroom.bishh.dev) | JavaScript · Web Audio · Canvas |
 | [site-auditor](https://github.com/prateekbisht23/site-auditor) | Audits a site like a QA engineer and a frontend dev together: 5 subagents on 3 isolated browsers, findings re-verified and mapped to WCAG and Core Web Vitals. Read-only by design. | Claude Code plugin · Chrome DevTools MCP |
 | [export-runner](https://github.com/prateekbisht23/export-runner) | Parallel FFmpeg export: keyframe-split segments, per-segment retries, resumable jobs and idempotent billing. | Go · FFmpeg |
 | [webview](https://github.com/prateekbisht23/webview) | Turns any mix of files, URLs, text and images into one self-contained, offline HTML page. | Claude Code plugin · Agent Skill |
